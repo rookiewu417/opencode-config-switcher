@@ -1,0 +1,19 @@
+[project]
+name = "opencode-config-switcher"
+version = "0.1.0"
+description = "OpenCode Configuration Switcher and Editor"
+requires-python = ">=3.11"
+dependencies = [
+    "customtkinter>=5.2.2",
+    "json5>=0.9.25",
+]
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=8.0.0",
+    "pyinstaller>=6.0.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
